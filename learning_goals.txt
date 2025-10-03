@@ -1,0 +1,3 @@
+1. Learn to create and manage RESTful APIs using Node.js and Express.
+2. Understand and implement MongoD for data storage and retrieval.
+3. Practice writing clean, modular, and well-documented backend code.
